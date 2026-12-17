@@ -1,0 +1,7 @@
+# Do not upload user secrets or shell histories indiscriminately
+.env
+*.key
+*.pem
+# Common OS clutter
+.DS_Store
+Thumbs.db

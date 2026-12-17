@@ -1,0 +1,20 @@
+name: Validate Linux Task 01 repository
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Check scripts and required submission layout
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash -n scripts/01-workspace.sh scripts/02-ownership-and-evidence.sh scripts/verify-local.sh
+          bash scripts/verify-local.sh --static
+          echo 'Repository validation passed. Kali practical must be completed separately.'
