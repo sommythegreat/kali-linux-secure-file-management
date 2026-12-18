@@ -1,0 +1,81 @@
+    1  whoami
+    2  ls
+    3  pwd
+    4  mkdir Mission
+    5  cd Mission
+    6  pwd
+    7  mkdir Intel
+    8  mkdir Ops
+    9  ls
+   10  cd Ops
+   11  mkdir Backup
+   12  cd ..
+   13  cd Intel
+   14  touch Targets.txt Routes.txt Keys.txt
+   15  ls
+   16  ls -l
+   17  ls -la
+   18  ls > Listing.txt
+   19  ls -l > Listing2.txt
+   20  ls -la Listing3.txt
+   21  ls > -la > Listing3.txt
+   22  ls -l
+   23  mv Listing.txt Listing1.txt
+   24  ls
+   25  rm -la
+   26  rm ./-la
+   27  ls
+   28  cd ..
+   29  cd Ops
+   30  pwd
+   31  ls
+   32  cd Backup
+   33  PWD
+   34  pwd
+   35  cd ..
+   36  cd Intel
+   37  ls
+   38  cp Routes.txt /home/agent007/Mission/Ops/Backup/
+   39  ls
+   40  rm Keys.txt
+   41  ls
+   42  cd ..
+   43  cd Ops
+   44  cd Backup
+   45  ls
+   46  cd ..
+   47  cd Intel
+   48  ls
+   49  chmod 640 Targets.txt
+   50  ls -l
+   51  cd ..
+   52  cd /home/agent007/Mission/Ops/Backup
+   53  ls
+   54  rm Routes.txt
+   55  ls
+   56  cd ..
+   57  cd Intel
+   58  ls
+   59  cp Routes.txt /home/agent007/Mission/Ops/Backup/
+   60  cd ..
+   61  cd /home/agent007/Mission/Ops/Backup
+   62  ls
+   63  cd ..
+   64  cd Intel
+   65  ls -l
+   66  cs ~
+   67  cd ~
+   68  exit
+   69  cd /home/agent007/Mission/Intel
+   70  ls
+   71  ls -l Targets.txt
+   72  cd ~
+   73  ls -laR /home/agent007/Mission/
+   74  history
+   75  exit
+   76  ls
+   77  tree ~
+   78  ls
+   79  tree ~ > Tree_output
+   80  history
+   81  history > commands_used.txt

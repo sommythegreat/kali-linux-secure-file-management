@@ -1,0 +1,14 @@
+/home/agent007
+├── Mission
+│   ├── Intel
+│   │   ├── Listing1.txt
+│   │   ├── Listing2.txt
+│   │   ├── Listing3.txt
+│   │   ├── Routes.txt
+│   │   └── Targets.txt
+│   └── Ops
+│       └── Backup
+│           └── Routes.txt
+└── Tree_output
+
+5 directories, 7 files
